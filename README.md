@@ -9,5 +9,16 @@ The address of the StockMarket contract is ```0x2b0C1D175768Fca9461A6f2742caFd6c
 ## The frontend
 <img width="1902" height="772" alt="image" src="https://github.com/user-attachments/assets/20d1ed4b-4a76-477e-ac34-d7ae14c94e4f" />
 
+## Run the code
+- Clone the repo
+- Run these:
+  ```
+  cd stock-market-dapp (1) 
+  npm install
+  npm run dev
+  ```
+- visit [http://localhost:3000/](http://localhost:3000/)
+
+
 ## Data
 Data is received from a public chainlink oracle, you can read more about it in the document.

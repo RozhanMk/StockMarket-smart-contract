@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  basePath: '/StockMarket-smart-contract',
   eslint: {
     ignoreDuringBuilds: true,
   },

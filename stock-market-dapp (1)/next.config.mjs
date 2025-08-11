@@ -1,16 +1,19 @@
 /** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === 'production';
 const nextConfig = {
-  output: 'export',
-  basePath: '/StockMarket-smart-contract',
   eslint: {
     ignoreDuringBuilds: true,
   },
   typescript: {
     ignoreBuildErrors: true,
   },
+  reactStrictMode: true,
   images: {
-    unoptimized: true,
+    unoptimized: true, // Disable default image optimization
   },
+  assetPrefix: isProd ? '/StockMarket-smart-contract/' : '',
+  basePath: isProd ? '/StockMarket-smart-contract' : '',
+  output: 'export'
 }
 
 export default nextConfig

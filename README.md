@@ -1,4 +1,4 @@
-## The final project of cryptocurrency course at SBU
+## The final project of cryptocurrency course
 
 Read the documentation from this [link](https://github.com/RozhanMk/StockMarket-smart-contract/blob/master/StockMarket%20Documentation.pdf).
 
